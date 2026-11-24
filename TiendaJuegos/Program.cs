@@ -152,6 +152,7 @@ public class Billetera
     public decimal Dinero
     {
         get => _dinero;
+
         set
         {
             if (value < 0)
