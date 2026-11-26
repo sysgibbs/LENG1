@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace Escuela
+namespace Definiciones
 {
     class Programa
     {
