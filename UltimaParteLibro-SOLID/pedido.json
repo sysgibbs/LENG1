@@ -1,0 +1,21 @@
+{
+  "Id": 101,
+  "Estado": 2,
+  "Cliente": {
+    "Id": 1,
+    "Nombre": "Juan P\u00E9rez"
+  },
+  "Productos": [
+    {
+      "Id": 1,
+      "Nombre": "Laptop Gamer",
+      "PrecioBase": 1500
+    },
+    {
+      "Id": 3,
+      "Nombre": "Antivirus Premium",
+      "PrecioBase": 100
+    }
+  ],
+  "DescuentoAplicado": 160
+}

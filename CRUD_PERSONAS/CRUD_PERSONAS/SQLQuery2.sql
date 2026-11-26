@@ -1,0 +1,4 @@
+USE CRUD_PERSONAS;
+GO
+
+SELECT * FROM Personas;

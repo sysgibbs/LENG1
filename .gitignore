@@ -1,0 +1,102 @@
+# ==========================================
+# 1. CARPETAS PERSONALES Y COMPILADOS
+# ==========================================
+**/Practice/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Ll]og/
+[Ll]ogs/
+publish/
+
+# ==========================================
+# 2. SECRETOS Y CONFIGURACIÓN SENSIBLE
+# ==========================================
+.env
+*.env
+appsettings.Development.json
+secrets.json
+
+# ==========================================
+# 3. EDITORES (VS Code, VSCodium, Visual Studio)
+# ==========================================
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.lscache
+
+# ==========================================
+# 4. ARCHIVOS DE COMPILACIÓN Y CACHÉ .NET
+# ==========================================
+*.dll
+*.exe
+*.pdb
+*.cache
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pgc
+*.pgd
+*.rsp
+!Directory.Build.rsp
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+*.binlog
+
+# ==========================================
+# 5. TESTS Y COBERTURA
+# ==========================================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResult.xml
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+
+# ==========================================
+# 6. SISTEMA OPERATIVO (Windows y macOS)
+# ==========================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes

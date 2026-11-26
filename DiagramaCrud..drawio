@@ -1,0 +1,84 @@
+<mxfile host="65bd71144e">
+    <diagram id="AGpwdw8mKDo9BtTE5Rn0" name="Page-1">
+        <mxGraphModel dx="774" dy="285" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Administrador" vertex="1">
+                    <mxGeometry height="60" width="30" x="90" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="cajero" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Cajero" vertex="1">
+                    <mxGeometry height="60" width="30" x="80" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="db" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Base de Datos SQL Server" vertex="1">
+                    <mxGeometry height="60" width="30" x="782" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeWidth=2;fillColor=none;verticalAlign=top;fontStyle=1;fontSize=14;" value="Sistema Punto de Venta" vertex="1">
+                    <mxGeometry height="550" width="450" x="250" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Iniciar Sesión&#xa;(FormLogin)" vertex="1">
+                    <mxGeometry height="60" width="160" x="260" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="form1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Gestionar Clientes&#xa;(Form1)" vertex="1">
+                    <mxGeometry height="60" width="160" x="300" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="formusers" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Gestionar Cajeros&#xa;(FormUsers)" vertex="1">
+                    <mxGeometry height="60" width="160" x="280" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="formreports" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Visualizar Reportes&#xa;(FormReports)" vertex="1">
+                    <mxGeometry height="60" width="160" x="470" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="formselect" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Seleccionar Turno&#xa;(FormSelectCashier)" vertex="1">
+                    <mxGeometry height="60" width="160" x="330" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="forminvoice" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Procesar Venta&#xa;(FormInvoice)" vertex="1">
+                    <mxGeometry height="60" width="160" x="340" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="dbcontext" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Gestionar Datos&#xa;(AppDbContext)" vertex="1">
+                    <mxGeometry height="60" width="160" x="530" y="425" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_f1" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;" target="form1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_fu" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;" target="formusers">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_fr" edge="1" parent="1" source="admin" style="endArrow=classic;html=1;rounded=0;" target="formreports">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cajero_login" edge="1" parent="1" source="cajero" style="endArrow=classic;html=1;rounded=0;" target="login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cajero_fs" edge="1" parent="1" source="cajero" style="endArrow=classic;html=1;rounded=0;" target="formselect">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cajero_fi" edge="1" parent="1" source="cajero" style="endArrow=classic;html=1;rounded=0;" target="forminvoice">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_f1_db" edge="1" parent="1" source="form1" style="endArrow=classic;html=1;rounded=0;dashed=1;" target="dbcontext">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_fu_db" edge="1" parent="1" source="formusers" style="endArrow=classic;html=1;rounded=0;dashed=1;" target="dbcontext">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_fr_db" edge="1" parent="1" source="formreports" style="endArrow=classic;html=1;rounded=0;dashed=1;" target="dbcontext">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_fi_db" edge="1" parent="1" source="forminvoice" style="endArrow=classic;html=1;rounded=0;dashed=1;" target="dbcontext">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_fs_db" edge="1" parent="1" source="formselect" style="endArrow=classic;html=1;rounded=0;dashed=1;" target="dbcontext">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_db_final" edge="1" parent="1" source="dbcontext" style="endArrow=classic;html=1;rounded=0;dashed=1;strokeWidth=2;" target="db">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="alnS30lS52ZWro5Qclie-3" edge="1" parent="1" source="admin" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cajero" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="65.00000000000011" y="240" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,23 @@
+@model MVC_EF.Models.Usuario
+
+@{
+    ViewData["Title"] = "Actualizar Usuario";
+}
+
+<h2>Actualizar Usuario</h2>
+
+<form asp-action="Editar" method="post">
+    <!-- Campo oculto indispensable para enviar el ID -->
+    <input type="hidden" asp-for="Id_Usuario" />
+
+    <div class="mb-3">
+        <label asp-for="Nombre" class="form-label"></label>
+        <input asp-for="Nombre" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Edad" class="form-label"></label>
+        <input asp-for="Edad" type="number" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Actualizar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
